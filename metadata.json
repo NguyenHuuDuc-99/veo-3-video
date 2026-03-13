@@ -1,0 +1,8 @@
+{
+  "name": "VEO3 Master Director",
+  "description": "A high-end prompt engineering and video generation suite for Google VEO3, specialized in product advertising.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
